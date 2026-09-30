@@ -1,6 +1,7 @@
 # 02 - Worldbuilding & Lore
 
 ## Status: MYTHOS FINALIZED
+[[Origin Document]]
 
 ## The Nature of the Lore
 The story of the Three Worlds is not an omniscient historical record. 
