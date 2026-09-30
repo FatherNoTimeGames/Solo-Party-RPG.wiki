@@ -90,6 +90,6 @@ Visual chaos ≠ mechanical chaos.
 *Which 3-5 biomes will be in the actual game? We cannot build all 
 eight at full fidelity.*
 
-[[01 - Game Vision]]
+[[01 - Game Vision|Game Vision]]
 [[02 - Worldbuilding & Lore]]
 [[05 - The Current World & Factions]] (Pending)
